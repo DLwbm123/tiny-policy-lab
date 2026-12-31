@@ -1,6 +1,6 @@
 torch 2.7.1+cu128 parameters 19588
 before 1 /12 0 /4
-update=1 loss=0.0000000 grad_norm=0.5605
+update=1 loss=0.0000000 grad_norm=0.5605 kl=0.0000000
 a b | y1 y2 | reward A | old_logp[2] | logp[2] | ratio[2] | active_clip[2]
 0 1 | 0 0 | 0.5 0.724 | -1.2726 -1.8413 | -1.2726 -1.8413 | 1.0000 1.0000 | 0.0000 0.0000
 0 1 | 2 2 | 0.0 -1.207 | -1.8521 -1.8802 | -1.8521 -1.8802 | 1.0000 1.0000 | 0.0000 0.0000
@@ -10,7 +10,7 @@ a b | y1 y2 | reward A | old_logp[2] | logp[2] | ratio[2] | active_clip[2]
 0 1 | 2 3 | 0.0 -1.207 | -1.8521 -1.0753 | -1.8521 -1.0753 | 1.0000 1.0000 | 0.0000 0.0000
 0 1 | 1 1 | 0.5 0.724 | -1.0884 -1.1820 | -1.0884 -1.1820 | 1.0000 1.0000 | 0.0000 0.0000
 0 1 | 0 3 | 0.5 0.724 | -1.2726 -0.8804 | -1.2726 -0.8804 | 1.0000 1.0000 | 0.0000 0.0000
-update=2 loss=-0.0329882 grad_norm=0.5992
+update=2 loss=-0.0325760 grad_norm=0.6041 kl=0.0412190
 a b | y1 y2 | reward A | old_logp[2] | logp[2] | ratio[2] | active_clip[2]
 0 1 | 0 0 | 0.5 0.724 | -1.2726 -1.8413 | -0.9254 -1.8027 | 1.4151 1.0393 | 1.0000 0.0000
 0 1 | 2 2 | 0.0 -1.207 | -1.8521 -1.8802 | -2.2819 -1.8241 | 0.6506 1.0577 | 1.0000 0.0000
@@ -20,15 +20,15 @@ a b | y1 y2 | reward A | old_logp[2] | logp[2] | ratio[2] | active_clip[2]
 0 1 | 2 3 | 0.0 -1.207 | -1.8521 -1.0753 | -2.2819 -1.3931 | 0.6506 0.7277 | 1.0000 1.0000
 0 1 | 1 1 | 0.5 0.724 | -1.0884 -1.1820 | -0.9339 -1.2476 | 1.1670 0.9365 | 0.0000 0.0000
 0 1 | 0 3 | 0.5 0.724 | -1.2726 -0.8804 | -0.9254 -1.2319 | 1.4151 0.7036 | 1.0000 0.0000
-step=1 sampled_reward_before=0.276 train_after 1 /12
-step=10 sampled_reward_before=0.969 train_after 12 /12
-step=20 sampled_reward_before=1.000 train_after 12 /12
-step=30 sampled_reward_before=1.000 train_after 12 /12
-step=40 sampled_reward_before=0.995 train_after 12 /12
-step=50 sampled_reward_before=0.995 train_after 12 /12
-step=60 sampled_reward_before=1.000 train_after 12 /12
-step=70 sampled_reward_before=1.000 train_after 12 /12
-step=80 sampled_reward_before=0.990 train_after 12 /12
-step=90 sampled_reward_before=1.000 train_after 12 /12
-step=100 sampled_reward_before=1.000 train_after 12 /12
-after 12 /12 4 /4
+step=1 sampled_reward_before=0.276 kl_update2=0.04122 train_after 1 /12
+step=10 sampled_reward_before=0.964 kl_update2=1.02571 train_after 12 /12
+step=20 sampled_reward_before=1.000 kl_update2=0.66293 train_after 12 /12
+step=30 sampled_reward_before=0.995 kl_update2=3.47669 train_after 12 /12
+step=40 sampled_reward_before=0.990 kl_update2=2.46020 train_after 12 /12
+step=50 sampled_reward_before=1.000 kl_update2=0.66711 train_after 12 /12
+step=60 sampled_reward_before=1.000 kl_update2=0.66707 train_after 12 /12
+step=70 sampled_reward_before=1.000 kl_update2=0.66700 train_after 12 /12
+step=80 sampled_reward_before=0.995 kl_update2=7.12423 train_after 12 /12
+step=90 sampled_reward_before=1.000 kl_update2=0.66704 train_after 12 /12
+step=100 sampled_reward_before=1.000 kl_update2=0.66702 train_after 12 /12
+after 12 /12 3 /4
